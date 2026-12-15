@@ -1,4 +1,4 @@
-const CACHE_NAME = "el-cooperativista-ahorro-v4";
+const CACHE_NAME = "el-cooperativista-ahorro-v6";
 const CORE_ASSETS = [
   "./",
   "./index.html",

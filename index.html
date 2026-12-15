@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#047857" />
+  <meta name="theme-color" content="#00A2E0" />
   <meta name="description" content="Reto de Ahorro Cooperativo de 52 semanas por El Cooperativista (@cooperativista_)." />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Ahorro Coop" />
+  <meta name="apple-mobile-web-app-title" content="COOP" />
 
-  <title>Reto de Ahorro Cooperativo | El Cooperativista</title>
+  <title>Reto de Ahorro Cooperativo | COOP</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
   <link rel="apple-touch-icon" href="./icon-192.png" />
@@ -21,20 +21,20 @@
 
   <style>
     :root {
-      --bg-app: #f3f8f5;
+      --bg-app: #f2f8fc;
       --bg-card: #ffffff;
-      --green-primary: #00bf63;
-      --green-dark: #065f46;
-      --green-mid: #047857;
-      --green-soft: #dcfce7;
-      --green-border: #bbf7d0;
+      --blue-primary: #00A2E0;
+      --blue-dark: #034e73;
+      --blue-mid: #007eb3;
+      --blue-soft: #e0f4fc;
+      --blue-border: #bae6fd;
       --gold-accent: #f59e0b;
       --gold-soft: #fef3c7;
-      --text-main: #132a1e;
-      --text-muted: #4b6356;
+      --text-main: #0f293a;
+      --text-muted: #476578;
       --danger: #dc2626;
-      --shadow-sm: 0 2px 8px rgba(6, 95, 70, 0.06);
-      --shadow-md: 0 8px 22px rgba(6, 95, 70, 0.12);
+      --shadow-sm: 0 2px 8px rgba(3, 78, 115, 0.06);
+      --shadow-md: 0 8px 22px rgba(3, 78, 115, 0.14);
     }
 
     * {
@@ -52,7 +52,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: 16px 14px 104px;
+      padding: 10px 12px 84px;
     }
 
     .app-container {
@@ -63,11 +63,11 @@
     /* Banner de Instalación PWA */
     .install-banner {
       display: none;
-      background: linear-gradient(135deg, var(--green-dark), var(--green-mid));
+      background: linear-gradient(135deg, var(--blue-dark), var(--blue-primary));
       color: #ffffff;
-      padding: 12px 14px;
-      border-radius: 14px;
-      margin-bottom: 14px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      margin-bottom: 10px;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
@@ -80,76 +80,76 @@
     }
 
     .install-text {
-      font-size: 0.82rem;
-      line-height: 1.35;
+      font-size: 0.78rem;
+      line-height: 1.3;
     }
 
     .install-text strong {
       display: block;
-      font-size: 0.9rem;
+      font-size: 0.86rem;
     }
 
     .btn-install {
       background-color: #ffffff;
-      color: var(--green-dark);
+      color: var(--blue-dark);
       border: none;
-      padding: 8px 13px;
-      border-radius: 10px;
+      padding: 7px 12px;
+      border-radius: 9px;
       font-weight: 800;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       cursor: pointer;
       white-space: nowrap;
       flex-shrink: 0;
     }
 
-    /* Encabezado */
+    /* Encabezado compacto */
     header {
       text-align: center;
-      margin-bottom: 14px;
+      margin-bottom: 10px;
     }
 
     h1 {
-      font-size: 1.42rem;
+      font-size: 1.28rem;
       font-weight: 800;
-      color: var(--green-dark);
+      color: var(--blue-dark);
       letter-spacing: -0.02em;
+      line-height: 1.15;
     }
 
     .subtitle {
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       color: var(--text-muted);
       margin-top: 2px;
       font-weight: 500;
     }
 
-    /* Tarjeta Principal: Nivel + Contabilizador + Racha + Barra */
+    /* Tarjeta Principal Compacta */
     .summary-card {
       background-color: var(--bg-card);
-      border-radius: 20px;
-      padding: 15px 16px 16px;
+      border-radius: 16px;
+      padding: 11px 13px 12px;
       box-shadow: var(--shadow-sm);
-      border: 1.5px solid var(--green-border);
-      margin-bottom: 16px;
+      border: 1.5px solid var(--blue-border);
+      margin-bottom: 11px;
     }
 
     .level-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
       gap: 8px;
     }
 
     .level-badge {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      background-color: var(--green-soft);
-      color: var(--green-dark);
-      border: 1px solid #86efac;
-      padding: 4px 10px;
+      background-color: var(--blue-soft);
+      color: var(--blue-dark);
+      border: 1px solid #7dd3fc;
+      padding: 3px 11px;
       border-radius: 999px;
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       font-weight: 800;
     }
 
@@ -162,125 +162,120 @@
     .btn-share-mini {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      background-color: #ecfdf5;
-      color: var(--green-mid);
-      border: 1px solid #a7f3d0;
-      padding: 5px 10px;
+      gap: 4px;
+      background-color: #f0f9ff;
+      color: var(--blue-mid);
+      border: 1px solid #bae6fd;
+      padding: 4px 10px;
       border-radius: 999px;
       font-family: inherit;
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       font-weight: 800;
       cursor: pointer;
       transition: background 0.15s ease;
     }
 
     .btn-share-mini:hover {
-      background-color: var(--green-soft);
+      background-color: var(--blue-soft);
     }
 
     /* Rectángulo con esquinas redondeadas del total ahorrado */
     .counter-box {
-      background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
-      border: 1.5px solid #6ee7b7;
-      border-radius: 16px;
-      padding: 14px 16px;
+      background: linear-gradient(135deg, #f0f9ff 0%, #bae6fd 100%);
+      border: 1.5px solid #7dd3fc;
+      border-radius: 14px;
+      padding: 10px 12px;
       text-align: center;
-      margin-bottom: 11px;
+      margin-bottom: 9px;
       transition: transform 0.2s ease;
     }
 
     .counter-box.bump {
-      transform: scale(1.03);
+      transform: scale(1.025);
     }
 
     .counter-label {
-      font-size: 0.76rem;
+      font-size: 0.7rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       font-weight: 700;
-      color: var(--green-mid);
-      margin-bottom: 3px;
+      color: var(--blue-mid);
+      margin-bottom: 2px;
     }
 
     .counter-amount {
-      font-size: 2.15rem;
+      font-size: 1.88rem;
       font-weight: 800;
-      color: var(--green-dark);
+      color: var(--blue-dark);
       line-height: 1.1;
-    }
-
-    .counter-meta {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      margin-top: 5px;
-      font-weight: 600;
     }
 
     /* Indicador de Racha Semanal + Botón Discreto de Recordatorio */
     .streak-wrapper {
-      background-color: #f8fbf9;
-      border: 1px solid #dcebe3;
-      border-radius: 12px;
-      padding: 9px 12px;
-      margin-bottom: 13px;
+      background-color: #f7fbfe;
+      border: 1px solid #d6ebf7;
+      border-radius: 11px;
+      padding: 7px 10px;
+      margin-bottom: 9px;
       transition: all 0.2s ease;
     }
 
     .streak-wrapper.active-week {
-      background-color: #f0fdf4;
-      border-color: #86efac;
+      background-color: #eff8fd;
+      border-color: #7dd3fc;
     }
 
     .streak-bar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
     }
 
     .streak-left {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
     }
 
     .streak-icon {
-      font-size: 1.15rem;
+      font-size: 1.05rem;
       line-height: 1;
     }
 
     .streak-title {
-      font-size: 0.8rem;
+      font-size: 0.77rem;
       font-weight: 800;
       color: var(--text-main);
+      line-height: 1.2;
     }
 
     .streak-sub {
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       color: var(--text-muted);
       font-weight: 600;
+      line-height: 1.2;
     }
 
     .streak-status {
-      font-size: 0.71rem;
+      font-size: 0.68rem;
       font-weight: 800;
-      padding: 4px 9px;
+      padding: 3px 8px;
       border-radius: 999px;
-      background-color: #e2ece7;
+      background-color: #e1eff7;
       color: var(--text-muted);
       white-space: nowrap;
     }
 
     .streak-wrapper.active-week .streak-status {
-      background-color: var(--green-primary);
+      background-color: var(--blue-primary);
       color: #ffffff;
     }
 
     .reminder-row {
-      margin-top: 7px;
-      padding-top: 6px;
-      border-top: 1px dashed #d6e6de;
+      margin-top: 5px;
+      padding-top: 4px;
+      border-top: 1px dashed #d3e7f3;
       display: flex;
       justify-content: flex-end;
     }
@@ -288,22 +283,22 @@
     .btn-reminder {
       background: none;
       border: none;
-      color: var(--green-mid);
+      color: var(--blue-mid);
       font-family: inherit;
-      font-size: 0.72rem;
+      font-size: 0.69rem;
       font-weight: 700;
       display: inline-flex;
       align-items: center;
       gap: 4px;
       cursor: pointer;
-      padding: 2px 4px;
+      padding: 1px 4px;
       border-radius: 6px;
       transition: background-color 0.15s ease, color 0.15s ease;
     }
 
     .btn-reminder:hover {
-      background-color: #e6f6ee;
-      color: var(--green-dark);
+      background-color: #e0f4fc;
+      color: var(--blue-dark);
     }
 
     /* Barra de Progreso */
@@ -315,14 +310,14 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       font-weight: 700;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
     .progress-percent {
-      color: var(--green-mid);
-      font-size: 0.94rem;
+      color: var(--blue-mid);
+      font-size: 0.88rem;
       font-weight: 800;
     }
 
@@ -332,14 +327,14 @@
 
     .progress-remaining {
       color: var(--text-muted);
-      font-size: 0.76rem;
-      font-weight: 600;
+      font-size: 0.74rem;
+      font-weight: 700;
     }
 
     .progress-track {
       width: 100%;
-      height: 14px;
-      background-color: #e2ece7;
+      height: 11px;
+      background-color: #e1eff7;
       border-radius: 999px;
       overflow: hidden;
     }
@@ -347,31 +342,31 @@
     .progress-fill {
       height: 100%;
       width: 0%;
-      background: linear-gradient(90deg, var(--green-mid), var(--green-primary));
+      background: linear-gradient(90deg, var(--blue-mid), var(--blue-primary));
       border-radius: 999px;
       transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .progress-fill.superado {
-      background: linear-gradient(90deg, var(--green-primary), var(--gold-accent));
+      background: linear-gradient(90deg, var(--blue-primary), var(--gold-accent));
     }
 
-    /* Tabla / Cuadrícula 5 x 11 (52 celdas activas + 3 vacías) */
+    /* Tabla / Cuadrícula Compacta 6 x 9 (52 celdas activas + 2 vacías) */
     .grid-wrapper {
       background-color: var(--bg-card);
-      border-radius: 20px;
-      padding: 13px;
+      border-radius: 16px;
+      padding: 10px;
       box-shadow: var(--shadow-sm);
-      border: 1px solid #e2ece7;
+      border: 1px solid #d6ebf7;
     }
 
     .grid-header-info {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 10px;
+      margin-bottom: 7px;
       padding: 0 2px;
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       color: var(--text-muted);
       font-weight: 600;
     }
@@ -379,9 +374,9 @@
     .btn-undo {
       background: none;
       border: none;
-      color: var(--green-mid);
+      color: var(--blue-mid);
       font-family: inherit;
-      font-size: 0.76rem;
+      font-size: 0.73rem;
       font-weight: 700;
       text-decoration: underline;
       cursor: pointer;
@@ -394,49 +389,49 @@
 
     .savings-grid {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      grid-template-rows: repeat(11, 1fr);
-      gap: 7px;
+      grid-template-columns: repeat(6, 1fr);
+      grid-template-rows: repeat(9, 1fr);
+      gap: 5px;
     }
 
     .cell {
-      aspect-ratio: 1 / 0.86;
-      border-radius: 11px;
-      border: 1.5px solid #d1e3da;
-      background-color: #f8fbf9;
+      height: clamp(33px, 8.6vw, 39px);
+      border-radius: 8px;
+      border: 1.5px solid #cde4f2;
+      background-color: #f7fbfe;
       color: var(--text-main);
       font-family: inherit;
-      font-size: clamp(0.82rem, 3.1vw, 0.96rem);
+      font-size: clamp(0.75rem, 2.7vw, 0.88rem);
       font-weight: 800;
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      transition: all 0.16s ease;
-      padding: 2px;
+      transition: all 0.14s ease;
+      padding: 1px;
       user-select: none;
+      position: relative;
     }
 
     .cell:hover:not(.saved) {
-      border-color: var(--green-primary);
-      background-color: #ecfdf5;
+      border-color: var(--blue-primary);
+      background-color: var(--blue-soft);
     }
 
     /* Casilla Seleccionada */
     .cell.selected {
-      background-color: var(--green-soft);
-      border: 2.5px solid var(--green-primary);
-      color: var(--green-dark);
+      background-color: var(--blue-soft);
+      border: 2.2px solid var(--blue-primary);
+      color: var(--blue-dark);
       transform: scale(1.06);
-      box-shadow: 0 4px 10px rgba(0, 191, 99, 0.25);
+      box-shadow: 0 3px 9px rgba(0, 162, 224, 0.28);
       z-index: 2;
     }
 
     /* Casilla ya Ahorrada */
     .cell.saved {
-      background-color: var(--green-mid);
-      border-color: var(--green-dark);
+      background-color: var(--blue-mid);
+      border-color: var(--blue-dark);
       color: #ffffff;
       cursor: default;
       opacity: 0.96;
@@ -444,30 +439,32 @@
 
     .cell.saved::after {
       content: "✓";
-      font-size: 0.64rem;
+      position: absolute;
+      top: 1px;
+      right: 3px;
+      font-size: 0.54rem;
       line-height: 1;
-      margin-top: 2px;
       opacity: 0.92;
     }
 
-    /* Las últimas 3 casillas vacías de la cuadrícula 5x11 */
+    /* Últimas 2 casillas vacías de la cuadrícula 6 x 9 */
     .cell-empty {
-      aspect-ratio: 1 / 0.86;
-      border-radius: 11px;
+      height: clamp(33px, 8.6vw, 39px);
+      border-radius: 8px;
       background-color: transparent;
-      border: 1px dashed #e2ece7;
+      border: 1px dashed #d6ebf7;
       pointer-events: none;
     }
 
     /* Banner Desbloqueo de Siguiente Nivel / Ronda */
     .next-round-box {
       display: none;
-      margin-top: 14px;
+      margin-top: 12px;
       text-align: center;
-      padding: 14px;
-      background: linear-gradient(135deg, #ecfdf5 0%, #fef3c7 100%);
-      border-radius: 14px;
-      border: 1.5px solid #6ee7b7;
+      padding: 12px;
+      background: linear-gradient(135deg, #e0f4fc 0%, #fef3c7 100%);
+      border-radius: 12px;
+      border: 1.5px solid #7dd3fc;
     }
 
     .next-round-box.visible {
@@ -475,71 +472,71 @@
     }
 
     .next-round-box p {
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       font-weight: 800;
-      color: var(--green-dark);
-      margin-bottom: 9px;
+      color: var(--blue-dark);
+      margin-bottom: 8px;
       line-height: 1.35;
     }
 
     .btn-next-round {
-      background-color: var(--green-dark);
+      background-color: var(--blue-dark);
       color: #ffffff;
       border: none;
-      padding: 11px 18px;
-      border-radius: 11px;
+      padding: 10px 16px;
+      border-radius: 10px;
       font-family: inherit;
       font-weight: 800;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       cursor: pointer;
       box-shadow: var(--shadow-sm);
     }
 
     /* Sección de Respaldo y Pie de Página */
     .footer-section {
-      margin-top: 18px;
+      margin-top: 14px;
       text-align: center;
     }
 
     .backup-controls {
       display: flex;
       justify-content: center;
-      gap: 10px;
-      margin-bottom: 14px;
+      gap: 8px;
+      margin-bottom: 10px;
       flex-wrap: wrap;
     }
 
     .btn-backup {
       background-color: #ffffff;
       color: var(--text-muted);
-      border: 1px solid #cfe0d7;
-      padding: 7px 12px;
-      border-radius: 10px;
+      border: 1px solid #c6dfee;
+      padding: 6px 11px;
+      border-radius: 9px;
       font-family: inherit;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.15s ease;
     }
 
     .btn-backup:hover {
-      border-color: var(--green-mid);
-      color: var(--green-dark);
+      border-color: var(--blue-primary);
+      color: var(--blue-dark);
     }
 
     .copyright-box {
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       color: var(--text-muted);
-      line-height: 1.5;
-      padding: 6px 8px;
+      line-height: 1.45;
+      padding: 4px 8px;
     }
 
     .copyright-box .handle {
       display: inline-block;
       margin-top: 3px;
       font-weight: 800;
-      color: var(--green-mid);
-      background-color: #e6f6ee;
+      color: var(--blue-mid);
+      background-color: #e0f4fc;
       padding: 3px 10px;
       border-radius: 999px;
       text-decoration: none;
@@ -551,29 +548,29 @@
       bottom: 0;
       left: 0;
       right: 0;
-      background: rgba(243, 248, 245, 0.93);
+      background: rgba(242, 248, 252, 0.94);
       backdrop-filter: blur(8px);
-      padding: 12px 16px 18px;
+      padding: 10px 14px 14px;
       display: flex;
       justify-content: center;
-      border-top: 1px solid #dce8e1;
+      border-top: 1px solid #d6ebf7;
       z-index: 20;
     }
 
     .btn-save {
       width: 100%;
       max-width: 480px;
-      background: linear-gradient(135deg, var(--green-primary) 0%, var(--green-mid) 100%);
+      background: linear-gradient(135deg, var(--blue-primary) 0%, var(--blue-mid) 100%);
       color: #ffffff;
       border: none;
-      border-radius: 16px;
-      padding: 16px 24px;
+      border-radius: 14px;
+      padding: 14px 22px;
       font-family: inherit;
-      font-size: 1.1rem;
+      font-size: 1.05rem;
       font-weight: 800;
       letter-spacing: 0.02em;
       cursor: pointer;
-      box-shadow: 0 6px 18px rgba(0, 191, 99, 0.35);
+      box-shadow: 0 5px 16px rgba(0, 162, 224, 0.35);
       transition: transform 0.15s ease, filter 0.15s ease;
     }
 
@@ -582,20 +579,20 @@
     }
 
     .btn-save.inactive-hint {
-      filter: saturate(0.75);
+      filter: saturate(0.78);
     }
 
     /* Notificación flotante (Toast) */
     .toast {
       position: fixed;
-      top: 18px;
+      top: 14px;
       left: 50%;
       transform: translateX(-50%) translateY(-140px);
-      background-color: var(--green-dark);
+      background-color: var(--blue-dark);
       color: #ffffff;
-      padding: 12px 18px;
-      border-radius: 14px;
-      font-size: 0.88rem;
+      padding: 11px 16px;
+      border-radius: 13px;
+      font-size: 0.85rem;
       font-weight: 700;
       box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
       z-index: 100;
@@ -618,12 +615,12 @@
 
     .toast-share-btn {
       background-color: #ffffff;
-      color: var(--green-dark);
+      color: var(--blue-dark);
       border: none;
       padding: 5px 10px;
       border-radius: 8px;
       font-family: inherit;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 800;
       cursor: pointer;
       white-space: nowrap;
@@ -634,7 +631,7 @@
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(10, 30, 20, 0.72);
+      background: rgba(6, 32, 48, 0.74);
       backdrop-filter: blur(4px);
       z-index: 200;
       align-items: center;
@@ -667,7 +664,7 @@
     .modal-header h2 {
       font-size: 1rem;
       font-weight: 800;
-      color: var(--green-dark);
+      color: var(--blue-dark);
     }
 
     .btn-close-modal {
@@ -686,9 +683,9 @@
       max-height: 56vh;
       object-fit: contain;
       border-radius: 14px;
-      border: 1px solid #d1e3da;
+      border: 1px solid #cde4f2;
       margin-bottom: 14px;
-      background: #f3f8f5;
+      background: #f2f8fc;
     }
 
     .modal-actions {
@@ -698,7 +695,7 @@
     }
 
     .btn-modal-primary {
-      background: linear-gradient(135deg, var(--green-primary), var(--green-mid));
+      background: linear-gradient(135deg, var(--blue-primary), var(--blue-mid));
       color: #ffffff;
       border: none;
       padding: 13px 16px;
@@ -710,9 +707,9 @@
     }
 
     .btn-modal-secondary {
-      background: #ecfdf5;
-      color: var(--green-dark);
-      border: 1px solid #a7f3d0;
+      background: #e0f4fc;
+      color: var(--blue-dark);
+      border: 1px solid #7dd3fc;
       padding: 10px 16px;
       border-radius: 12px;
       font-family: inherit;
@@ -737,7 +734,7 @@
     <!-- Aviso de instalación en pantalla de inicio -->
     <div id="installBanner" class="install-banner">
       <div class="install-text" id="installText">
-        <strong>Instala la App en tu celular</strong>
+        <strong>Instala COOP en tu celular</strong>
         Guarda tu reto en la pantalla de inicio y úsalo sin internet.
       </div>
       <button id="btnInstall" class="btn-install" type="button">Instalar</button>
@@ -746,13 +743,13 @@
     <!-- Título Superior -->
     <header>
       <h1>Reto de Ahorro Cooperativo</h1>
-      <p class="subtitle">Elige una cantidad de la tabla y construye tu ahorro semanal</p>
+      <p class="subtitle">Elige una cantidad y construye tu ahorro</p>
     </header>
 
     <!-- Contabilizador + Racha Semanal + Barra de Porcentaje -->
     <section class="summary-card" aria-label="Resumen de ahorro">
       <div class="level-row">
-        <span class="level-badge" id="levelBadge">Nivel 1 • Semilla Cooperativa</span>
+        <span class="level-badge" id="levelBadge">Nivel 1</span>
         <button type="button" class="btn-share-mini" id="btnOpenShare">
           Compartir avance
         </button>
@@ -761,7 +758,6 @@
       <div class="counter-box" id="counterBox">
         <div class="counter-label">Total Ahorrado</div>
         <div class="counter-amount" id="totalAmount">L. 0</div>
-        <div class="counter-meta" id="metaText">Meta 100% del reto: 20,670</div>
       </div>
 
       <!-- Contador de Racha Semanal + Recordatorio -->
@@ -770,8 +766,8 @@
           <div class="streak-left">
             <span class="streak-icon" aria-hidden="true">🔥</span>
             <div>
-              <div class="streak-title" id="streakTitle">Racha Semanal: 0 semanas</div>
-              <div class="streak-sub" id="streakSub">Ahorra esta semana para iniciar tu racha</div>
+              <div class="streak-title" id="streakTitle">Racha Semanal: 0 Semanas</div>
+              <div class="streak-sub" id="streakSub">Ahorrá y mantén tu racha</div>
             </div>
           </div>
           <span class="streak-status" id="streakStatus">Pendiente</span>
@@ -786,7 +782,7 @@
       <div class="progress-section">
         <div class="progress-header">
           <span class="progress-percent" id="progressPercent">0.0% completado</span>
-          <span class="progress-remaining" id="progressRemaining">Faltan 20,670</span>
+          <span class="progress-remaining" id="progressRemaining">Faltan L. 20,670</span>
         </div>
         <div class="progress-track">
           <div class="progress-fill" id="progressFill"></div>
@@ -794,7 +790,7 @@
       </div>
     </section>
 
-    <!-- Cuadrícula Principal 5 x 11 (52 cantidades + 3 espacios vacíos) -->
+    <!-- Cuadrícula Principal Compacta 6 x 9 (52 cantidades + 2 espacios vacíos) -->
     <main class="grid-wrapper">
       <div class="grid-header-info">
         <span id="weeksCount">Ronda 1: 0 de 52 semanas</span>
@@ -821,7 +817,7 @@
       </div>
 
       <div class="copyright-box">
-        <div>Todos los Derechos Reservados | El Cooperativista 2026-2027</div>
+        <div>Todos los Derechos Reservados | El Cooperativista 2027</div>
         <a href="https://www.tiktok.com/@cooperativista_" target="_blank" rel="noopener" class="handle">@cooperativista_</a>
       </div>
     </footer>
@@ -864,14 +860,6 @@
     const CANTIDADES_52 = Array.from({ length: 52 }, (_, i) => (i + 1) * INCREMENTO_SEMANAL);
     const META_BASE = CANTIDADES_52.reduce((acc, val) => acc + val, 0); // 20,670
 
-    const NOMBRES_NIVEL = [
-      "Semilla Cooperativa",
-      "Socio Constante",
-      "Impulsor del Ahorro",
-      "Líder Financiero",
-      "Maestro Cooperativista"
-    ];
-
     const MENSAJES_EXITO = [
       "¡Bien hecho, ahorro registrado!",
       "¡Excelente, tus ahorros están creciendo!",
@@ -882,7 +870,6 @@
 
     /* =====================================================================
        ESPACIO RESERVADO PARA MENSAJES DE HITOS (25%, 50%, 100%)
-       Cuando tengas redactados tus textos exactos, aquí los conectaremos.
     ===================================================================== */
     const MENSAJES_HITOS = {
       25: null,
@@ -894,13 +881,13 @@
 
     // Estado persistente
     let state = {
-      round: 1,               // Ronda / Nivel actual (1, 2, 3...)
-      savedIndices: [],       // Índices (0 a 51) marcados en la ronda actual
-      totalSaved: 0,          // Total acumulado en Lempiras (persiste entre rondas)
-      streak: 0,              // Racha semanal consecutiva
-      bestStreak: 0,          // Récord personal de semanas seguidas
-      lastSaveWeekStart: null,// Timestamp del lunes 00:00 de la última semana ahorrada
-      history: []             // Historial de la ronda actual para permitir deshacer
+      round: 1,
+      savedIndices: [],
+      totalSaved: 0,
+      streak: 0,
+      bestStreak: 0,
+      lastSaveWeekStart: null,
+      history: []
     };
 
     let selectedIndex = null;
@@ -911,7 +898,6 @@
     const gridEl = document.getElementById("savingsGrid");
     const levelBadgeEl = document.getElementById("levelBadge");
     const totalAmountEl = document.getElementById("totalAmount");
-    const metaTextEl = document.getElementById("metaText");
     const streakBarEl = document.getElementById("streakBar");
     const streakTitleEl = document.getElementById("streakTitle");
     const streakSubEl = document.getElementById("streakSub");
@@ -932,7 +918,7 @@
     // Utilidades de calendario semanal (Lunes 00:00 hora local)
     function getWeekStartTimestamp(date = new Date()) {
       const d = new Date(date.getFullYear(), date.getMonth(), date.getDate());
-      const day = d.getDay(); // 0 = Domingo, 1 = Lunes ... 6 = Sábado
+      const day = d.getDay();
       const diffToMonday = (day === 0 ? -6 : 1 - day);
       d.setDate(d.getDate() + diffToMonday);
       d.setHours(0, 0, 0, 0);
@@ -960,9 +946,12 @@
       return `L. ${formatNumber(amount)}`;
     }
 
+    function formatStreakLabel(count) {
+      return count === 1 ? "1 Semana" : `${count} Semanas`;
+    }
+
     function getLevelTitle(round) {
-      const idx = Math.min(round - 1, NOMBRES_NIVEL.length - 1);
-      return `Nivel ${round} • ${NOMBRES_NIVEL[idx]}`;
+      return `Nivel ${round}`;
     }
 
     // Persistencia en navegador
@@ -1021,7 +1010,7 @@
       }, allowShareAction ? 4200 : 3200);
     }
 
-    // Dibujar cuadrícula 5 x 11 (52 casillas con números limpios + 3 espacios vacíos)
+    // Dibujar cuadrícula compacta 6 x 9 (52 casillas con números limpios + 2 espacios vacíos)
     function renderGrid() {
       gridEl.innerHTML = "";
 
@@ -1049,8 +1038,8 @@
         gridEl.appendChild(btn);
       });
 
-      // Últimos 3 espacios vacíos para completar el rectángulo de 5 x 11 (55 celdas)
-      for (let i = 0; i < 3; i++) {
+      // Últimos 2 espacios vacíos para completar el rectángulo de 6 x 9 (54 celdas)
+      for (let i = 0; i < 2; i++) {
         const emptyDiv = document.createElement("div");
         emptyDiv.className = "cell-empty";
         emptyDiv.setAttribute("aria-hidden", "true");
@@ -1080,31 +1069,23 @@
       const activeStreak = getActiveStreak();
       const savedThisWeek = state.lastSaveWeekStart === currentWeekStart && activeStreak > 0;
 
-      const labelSemanas = activeStreak === 1 ? "1 semana" : `${activeStreak} semanas`;
-      streakTitleEl.textContent = `Racha Semanal: ${labelSemanas}`;
+      streakTitleEl.textContent = `Racha Semanal: ${formatStreakLabel(activeStreak)}`;
 
       if (savedThisWeek) {
         streakBarEl.classList.add("active-week");
-        streakStatusEl.textContent = "Semana asegurada ✓";
+        streakStatusEl.textContent = "Semana Cumplida ✓";
         streakSubEl.textContent = state.bestStreak > activeStreak
-          ? `¡Cumpliste esta semana! Récord: ${state.bestStreak} sem.`
-          : "¡Cumpliste esta semana! Sigue sumando si deseas.";
-      } else if (activeStreak > 0) {
-        streakBarEl.classList.remove("active-week");
-        streakStatusEl.textContent = "Por asegurar";
-        streakSubEl.textContent = "Ahorra hoy para subir tu racha a " + (activeStreak + 1) + " semanas";
+          ? `¡Cumpliste tu racha! Récord: ${formatStreakLabel(state.bestStreak)}`
+          : "¡Cumpliste tu racha de esta semana!";
       } else {
         streakBarEl.classList.remove("active-week");
-        streakStatusEl.textContent = "Pendiente";
-        streakSubEl.textContent = state.bestStreak > 0
-          ? `Ahorra esta semana para iniciar racha (Récord: ${state.bestStreak} sem.)`
-          : "Ahorra esta semana para iniciar tu racha";
+        streakStatusEl.textContent = activeStreak > 0 ? "Por cumplir" : "Pendiente";
+        streakSubEl.textContent = "Ahorrá y mantén tu racha";
       }
     }
 
     function updateDashboard() {
       totalAmountEl.textContent = formatTotalLempiras(state.totalSaved);
-      metaTextEl.textContent = `Meta 100% del reto: ${formatNumber(META_BASE)}`;
 
       levelBadgeEl.textContent = getLevelTitle(state.round);
       levelBadgeEl.classList.toggle("level-up", state.round > 1 || state.totalSaved >= META_BASE);
@@ -1118,7 +1099,7 @@
       progressPercentEl.textContent = `${formattedPercent}% completado`;
 
       if (remaining > 0) {
-        progressRemainingEl.textContent = `Faltan ${formatNumber(remaining)}`;
+        progressRemainingEl.textContent = `Faltan L. ${formatNumber(remaining)}`;
         progressPercentEl.classList.remove("superado");
         progressFillEl.classList.remove("superado");
       } else if (remaining === 0) {
@@ -1127,7 +1108,7 @@
         progressFillEl.classList.add("superado");
       } else {
         const extra = Math.abs(remaining);
-        progressRemainingEl.textContent = `¡Superado por +${formatNumber(extra)}!`;
+        progressRemainingEl.textContent = `¡Superado por +L. ${formatNumber(extra)}!`;
         progressPercentEl.classList.add("superado");
         progressFillEl.classList.add("superado");
       }
@@ -1204,7 +1185,7 @@
       setTimeout(() => counterBoxEl.classList.remove("bump"), 220);
 
       const randomMsg = MENSAJES_EXITO[Math.floor(Math.random() * MENSAJES_EXITO.length)];
-      const streakNote = streakIncreased ? ` • Racha: ${state.streak} sem.` : "";
+      const streakNote = streakIncreased ? ` • ¡Cumpliste tu racha (${formatStreakLabel(state.streak)})!` : "";
       showToast(`${randomMsg} (+${amount}${streakNote})`, false, true);
     });
 
@@ -1265,16 +1246,15 @@
 
     btnReminderEl.addEventListener("click", () => {
       const now = new Date();
-      // Programa el primer recordatorio el próximo sábado a las 9:00 AM
       const start = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 9, 0, 0);
-      const dayOfWeek = start.getDay(); // 6 = Sábado
+      const dayOfWeek = start.getDay();
       let daysUntilSaturday = (6 - dayOfWeek + 7) % 7;
       if (daysUntilSaturday === 0 && now.getHours() >= 9) {
         daysUntilSaturday = 7;
       }
       start.setDate(start.getDate() + daysUntilSaturday);
 
-      const end = new Date(start.getTime() + 30 * 60 * 1000); // Duración 30 min
+      const end = new Date(start.getTime() + 30 * 60 * 1000);
       const dtStamp = formatICSDateLocal(now);
       const dtStart = formatICSDateLocal(start);
       const dtEnd = formatICSDateLocal(end);
@@ -1283,7 +1263,7 @@
       const icsContent = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
-        "PRODID:-//El Cooperativista//Reto de Ahorro Cooperativo//ES",
+        "PRODID:-//COOP//Reto de Ahorro Cooperativo//ES",
         "CALSCALE:GREGORIAN",
         "METHOD:PUBLISH",
         "BEGIN:VEVENT",
@@ -1292,8 +1272,8 @@
         `DTSTART:${dtStart}`,
         `DTEND:${dtEnd}`,
         "RRULE:FREQ=WEEKLY;COUNT=52",
-        "SUMMARY:Reto de Ahorro Cooperativo",
-        `DESCRIPTION:¡Es día de ahorro! Entra a tu app, selecciona una casilla y mantén activa tu Racha Semanal. (${appUrl})`,
+        "SUMMARY:Reto de Ahorro Cooperativo - COOP",
+        `DESCRIPTION:¡Es día de ahorro! Entra a COOP, selecciona una casilla y mantén activa tu Racha Semanal. (${appUrl})`,
         `URL:${appUrl}`,
         "BEGIN:VALARM",
         "TRIGGER:-PT15M",
@@ -1308,7 +1288,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "recordatorio-ahorro-cooperativo.ics";
+      a.download = "recordatorio-ahorro-coop.ics";
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -1356,14 +1336,16 @@
       const W = 1080;
       const H = 1350;
 
+      // Fondo degradado azul marca (#00A2E0)
       const bgGrad = ctx.createLinearGradient(0, 0, W, H);
-      bgGrad.addColorStop(0, "#064e3b");
-      bgGrad.addColorStop(0.55, "#047857");
-      bgGrad.addColorStop(1, "#00bf63");
+      bgGrad.addColorStop(0, "#034e73");
+      bgGrad.addColorStop(0.55, "#007eb3");
+      bgGrad.addColorStop(1, "#00A2E0");
       ctx.fillStyle = bgGrad;
       ctx.fillRect(0, 0, W, H);
 
-      ctx.fillStyle = "rgba(255, 255, 255, 0.06)";
+      // Círculos decorativos sutiles
+      ctx.fillStyle = "rgba(255, 255, 255, 0.07)";
       ctx.beginPath();
       ctx.arc(960, 140, 260, 0, Math.PI * 2);
       ctx.fill();
@@ -1371,10 +1353,12 @@
       ctx.arc(120, 1220, 300, 0, Math.PI * 2);
       ctx.fill();
 
+      // Tarjeta blanca central
       ctx.fillStyle = "#ffffff";
       drawRoundedRect(ctx, 70, 85, W - 140, H - 170, 48);
       ctx.fill();
 
+      // Logo opcional si existe en el repositorio
       const logoImg = await loadLogoImage();
       let cursorY = 165;
       if (logoImg) {
@@ -1386,88 +1370,95 @@
         cursorY = 280;
       }
 
-      ctx.fillStyle = "#065f46";
+      // Título superior
+      ctx.fillStyle = "#034e73";
       ctx.font = "800 42px 'Plus Jakarta Sans', sans-serif";
       ctx.textAlign = "center";
       ctx.fillText("RETO DE AHORRO", W / 2, cursorY);
       ctx.fillText("COOPERATIVO", W / 2, cursorY + 50);
 
+      // Pastilla de Nivel
       const levelText = getLevelTitle(state.round).toUpperCase();
-      ctx.fillStyle = "#dcfce7";
-      drawRoundedRect(ctx, W / 2 - 270, cursorY + 80, 540, 54, 27);
+      ctx.fillStyle = "#e0f4fc";
+      drawRoundedRect(ctx, W / 2 - 170, cursorY + 78, 340, 52, 26);
       ctx.fill();
-      ctx.fillStyle = "#047857";
-      ctx.font = "800 25px 'Plus Jakarta Sans', sans-serif";
-      ctx.fillText(levelText, W / 2, cursorY + 116);
+      ctx.fillStyle = "#007eb3";
+      ctx.font = "800 26px 'Plus Jakarta Sans', sans-serif";
+      ctx.fillText(levelText, W / 2, cursorY + 113);
 
-      const boxY = cursorY + 165;
-      ctx.fillStyle = "#ecfdf5";
-      drawRoundedRect(ctx, 130, boxY, W - 260, 235, 36);
+      // Caja central del monto ahorrado (tipografía ampliada de alto impacto)
+      const boxY = cursorY + 158;
+      ctx.fillStyle = "#f0f9ff";
+      drawRoundedRect(ctx, 120, boxY, W - 240, 265, 36);
       ctx.fill();
-      ctx.strokeStyle = "#6ee7b7";
+      ctx.strokeStyle = "#7dd3fc";
       ctx.lineWidth = 4;
       ctx.stroke();
 
-      ctx.fillStyle = "#047857";
-      ctx.font = "700 28px 'Plus Jakarta Sans', sans-serif";
+      ctx.fillStyle = "#007eb3";
+      ctx.font = "700 29px 'Plus Jakarta Sans', sans-serif";
       ctx.fillText("TOTAL AHORRADO", W / 2, boxY + 62);
 
-      ctx.fillStyle = "#064e3b";
-      ctx.font = "800 92px 'Plus Jakarta Sans', sans-serif";
-      ctx.fillText(formatTotalLempiras(state.totalSaved), W / 2, boxY + 168);
+      const totalStr = formatTotalLempiras(state.totalSaved);
+      const amountFontSize = totalStr.length > 10 ? 102 : 122;
+      ctx.fillStyle = "#034e73";
+      ctx.font = `800 ${amountFontSize}px 'Plus Jakarta Sans', sans-serif`;
+      ctx.fillText(totalStr, W / 2, boxY + 195);
 
+      // Pastilla de Racha Semanal
       const activeStreak = getActiveStreak();
-      const streakTxt = activeStreak === 1
-        ? "🔥 Racha Semanal: 1 semana"
-        : `🔥 Racha Semanal: ${activeStreak} semanas`;
-      const streakY = boxY + 262;
+      const streakTxt = `🔥 Racha Semanal: ${formatStreakLabel(activeStreak)}`;
+      const streakY = boxY + 292;
       ctx.fillStyle = "#fef3c7";
-      drawRoundedRect(ctx, W / 2 - 255, streakY, 510, 56, 28);
+      drawRoundedRect(ctx, W / 2 - 265, streakY, 530, 56, 28);
       ctx.fill();
       ctx.fillStyle = "#92400e";
       ctx.font = "800 27px 'Plus Jakarta Sans', sans-serif";
       ctx.fillText(streakTxt, W / 2, streakY + 37);
 
-      const barY = streakY + 115;
+      // Barra de progreso
+      const barY = streakY + 112;
       const rawPercent = (state.totalSaved / META_BASE) * 100;
       const pctText = `${rawPercent.toFixed(1)}% COMPLETADO`;
 
-      ctx.fillStyle = rawPercent >= 100 ? "#b45309" : "#047857";
+      ctx.fillStyle = rawPercent >= 100 ? "#b45309" : "#007eb3";
       ctx.font = "800 34px 'Plus Jakarta Sans', sans-serif";
       ctx.fillText(pctText, W / 2, barY);
 
       const trackX = 140;
       const trackW = W - 280;
       const trackH = 34;
-      ctx.fillStyle = "#e2ece7";
+      ctx.fillStyle = "#e1eff7";
       drawRoundedRect(ctx, trackX, barY + 24, trackW, trackH, 17);
       ctx.fill();
 
       const fillW = Math.max(24, (Math.min(rawPercent, 100) / 100) * trackW);
       if (rawPercent > 0) {
-        ctx.fillStyle = rawPercent >= 100 ? "#f59e0b" : "#00bf63";
+        ctx.fillStyle = rawPercent >= 100 ? "#f59e0b" : "#00A2E0";
         drawRoundedRect(ctx, trackX, barY + 24, fillW, trackH, 17);
         ctx.fill();
       }
 
-      ctx.fillStyle = "#4b6356";
+      // Detalle de semanas
+      ctx.fillStyle = "#476578";
       ctx.font = "700 28px 'Plus Jakarta Sans', sans-serif";
-      ctx.fillText(`Ronda ${state.round}: ${state.savedIndices.length} de 52 semanas cumplidas`, W / 2, barY + 106);
+      ctx.fillText(`Ronda ${state.round}: ${state.savedIndices.length} de 52 semanas cumplidas`, W / 2, barY + 104);
 
-      ctx.strokeStyle = "#e2ece7";
+      // Pie de marca limpio
+      ctx.strokeStyle = "#e1eff7";
       ctx.lineWidth = 3;
       ctx.beginPath();
-      ctx.moveTo(160, H - 245);
-      ctx.lineTo(W - 160, H - 245);
+      ctx.moveTo(160, H - 235);
+      ctx.lineTo(W - 160, H - 235);
       ctx.stroke();
 
-      ctx.fillStyle = "#132a1e";
+      ctx.fillStyle = "#0f293a";
       ctx.font = "700 29px 'Plus Jakarta Sans', sans-serif";
-      ctx.fillText("¡Construyendo disciplina financiera!", W / 2, H - 188);
+      ctx.fillText("¡Construyendo disciplina financiera!", W / 2, H - 180);
 
-      ctx.fillStyle = "#00bf63";
-      ctx.font = "800 33px 'Plus Jakarta Sans', sans-serif";
-      ctx.fillText("El Cooperativista  •  @cooperativista_", W / 2, H - 135);
+      ctx.fillStyle = "#00A2E0";
+      ctx.font = "800 38px 'Plus Jakarta Sans', sans-serif";
+      ctx.fillText("@cooperativista", W / 2, H - 125);
 
       return new Promise((resolve) => {
         shareCanvas.toBlob((blob) => {
@@ -1491,13 +1482,13 @@
 
     btnNativeShare.addEventListener("click", async () => {
       if (!currentCardBlob) return;
-      const file = new File([currentCardBlob], "reto-ahorro-cooperativo.png", { type: "image/png" });
+      const file = new File([currentCardBlob], "reto-ahorro-coop.png", { type: "image/png" });
 
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
         try {
           await navigator.share({
             title: "Mi Reto de Ahorro Cooperativo",
-            text: `¡Llevo ${formatTotalLempiras(state.totalSaved)} ahorrados y una racha de ${getActiveStreak()} semanas en el Reto de Ahorro Cooperativo de @cooperativista_!`,
+            text: `¡Llevo ${formatTotalLempiras(state.totalSaved)} ahorrados y una racha de ${formatStreakLabel(getActiveStreak())} en el Reto de Ahorro Cooperativo de @cooperativista!`,
             files: [file]
           });
           return;
@@ -1513,7 +1504,7 @@
       if (!sharePreviewImg.src) return;
       const a = document.createElement("a");
       a.href = sharePreviewImg.src;
-      a.download = `ahorro-cooperativo-ronda-${state.round}.png`;
+      a.download = `ahorro-coop-ronda-${state.round}.png`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -1529,7 +1520,7 @@
     btnExport.addEventListener("click", () => {
       const backupPayload = {
         app: "RetoAhorroCooperativo_ElCooperativista",
-        version: 4,
+        version: 6,
         exportedAt: new Date().toISOString(),
         data: state
       };
@@ -1540,7 +1531,7 @@
 
       const a = document.createElement("a");
       a.href = url;
-      a.download = `respaldo-ahorro-cooperativo-${dateStr}.json`;
+      a.download = `respaldo-coop-${dateStr}.json`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -1623,7 +1614,7 @@
 
       const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
       if (isIOS) {
-        installText.innerHTML = `<strong>Instala en tu iPhone</strong>Toca <b>Compartir (⬆️)</b> abajo y luego <b>"Agregar a pantalla de inicio"</b>.`;
+        installText.innerHTML = `<strong>Instala COOP en tu iPhone</strong>Toca <b>Compartir (⬆️)</b> abajo y luego <b>"Agregar a pantalla de inicio"</b>.`;
         btnInstall.textContent = "Entendido";
         btnInstall.addEventListener("click", () => {
           installBanner.classList.remove("visible");

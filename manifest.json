@@ -1,11 +1,11 @@
 {
   "name": "Reto de Ahorro Cooperativo",
-  "short_name": "Ahorro Coop",
+  "short_name": "COOP",
   "description": "Reto de ahorro de 52 semanas por El Cooperativista (@cooperativista_).",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#f3f8f5",
-  "theme_color": "#047857",
+  "background_color": "#f2f8fc",
+  "theme_color": "#00A2E0",
   "orientation": "portrait",
   "icons": [
     {
