@@ -1,4 +1,4 @@
-const CACHE_NAME = "el-cooperativista-ahorro-v6";
+const CACHE_NAME = "el-cooperativista-ahorro-v7";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -29,7 +29,23 @@ self.addEventListener("activate", (event) => {
 });
 
 self.addEventListener("fetch", (event) => {
+  const req = event.request;
+  if (req.method !== "GET") return;
+
+  if (req.mode === "navigate" || req.url.endsWith("index.html") || req.url.endsWith("manifest.json")) {
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          const clone = res.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
+          return res;
+        })
+        .catch(() => caches.match(req))
+    );
+    return;
+  }
+
   event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request))
+    caches.match(req).then((cached) => cached || fetch(req))
   );
 });
